@@ -1,0 +1,148 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ivory: #faf9f6;
+  --burgundy: #4A0711;
+  --gold: #A18455;
+  --ink: #211719;
+  --muted: #77736e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.serif {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.container {
+  width: min(1180px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 22px;
+  background: var(--burgundy);
+  color: white;
+  font-size: 11px;
+  letter-spacing: .14em;
+  transition: .25s;
+  border: 1px solid var(--burgundy);
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--burgundy);
+}
+
+.btn-outline:hover {
+  color: white;
+}
+
+.section {
+  padding: 72px 0;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: .28em;
+  text-transform: uppercase;
+}
+
+.page-hero {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+  background: #f1eee8;
+}
+
+.page-hero h1 {
+  color: var(--burgundy);
+  font: 48px Georgia, serif;
+  margin: 20px 0 12px;
+}
+
+.page-hero p {
+  max-width: 620px;
+  line-height: 1.8;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.product-image {
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  object-fit: cover;
+  background: #eee8df;
+}
+
+.product-card h3 {
+  font: 22px Georgia, serif;
+  color: var(--burgundy);
+  margin: 14px 0 6px;
+}
+
+.product-card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .page-hero h1 {
+    font-size: 38px;
+  }
+
+  .section {
+    padding: 48px 0;
+  }
+}
+
+@media (max-width: 460px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,10 @@
+export type Product = { id: string; slug: string; name: string; category: string; price: number; image: string; tag?: string; description: string };
+export const products: Product[] = [
+ { id:"p1",slug:"golden-grace-necklace",name:"Golden Grace Necklace",category:"Necklaces",price:3500,image:"https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=85",tag:"BESTSELLER",description:"A graceful handcrafted necklace designed to bring a subtle golden glow to your everyday moments."},
+ { id:"p2",slug:"pearl-elegance",name:"Pearl Elegance",category:"Necklaces",price:2800,image:"https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=85",tag:"NEW ARRIVAL",description:"Classic pearl-inspired elegance with a soft, timeless finish."},
+ { id:"p3",slug:"classic-gold-bracelet",name:"Classic Gold Bracelet",category:"Bracelets",price:2200,image:"https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=85",tag:"POPULAR",description:"A delicate bracelet made to complement your personal style."},
+ { id:"p4",slug:"elegant-gold-rings",name:"Elegant Gold Rings",category:"Rings",price:1800,image:"https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=85",tag:"ELEGANT",description:"A lovely statement of simplicity and thoughtful craftsmanship."},
+ { id:"p5",slug:"royal-jewellery-set",name:"Royal Jewellery Set",category:"Personalized Gifts",price:4500,image:"https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=85",tag:"SPECIAL",description:"A beautiful jewellery set for memorable celebrations and gifting."},
+ { id:"p6",slug:"golden-charm-bracelet",name:"Golden Charm Bracelet",category:"Bracelets",price:2500,image:"https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=900&q=85",tag:"HANDMADE",description:"A charming handmade accessory with refined details."}
+];
+export const money = (price:number) => `Rs. ${price.toLocaleString("en-PK")}`;
